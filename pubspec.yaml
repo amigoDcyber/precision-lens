@@ -1,0 +1,41 @@
+name: precision_lens
+description: QR & Barcode Scanner by amigoDcyber
+publish_to: 'none'
+version: 2.4.0+92
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mobile_scanner: ^5.2.3
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  provider: ^6.1.2
+  permission_handler: ^11.3.1
+  url_launcher: ^6.3.0
+  google_fonts: ^6.2.1
+  share_plus: ^9.0.0
+  path_provider: ^2.1.3
+  shared_preferences: ^2.2.3
+  intl: ^0.19.0
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon_max.png"
+  adaptive_icon_background: "#121c2a"
+  adaptive_icon_foreground: "assets/images/app_icon_max.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
