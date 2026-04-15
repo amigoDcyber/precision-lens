@@ -128,7 +128,7 @@ class SettingsScreen extends StatelessWidget {
                         size: 20),
                     onTap: () async {
                       final url = Uri.parse(
-                          'https://github.com/dcyber/precision-lens');
+                          'https://github.com/amigoDcyber/precision-lens');
                       if (await canLaunchUrl(url)) {
                         await launchUrl(url,
                             mode: LaunchMode.externalApplication);
